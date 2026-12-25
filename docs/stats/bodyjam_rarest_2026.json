@@ -1,72 +1,44 @@
 {
   "range": {
-    "start": "2025-12-19",
-    "end": "2026-12-19"
+    "start": "2025-12-26",
+    "end": "2026-12-26"
   },
   "timezone": "Asia/Shanghai",
   "rows": [
     {
       "rank": 1,
-      "item": "BodyJam 82",
+      "item": "BodyJam 89",
       "count": 1,
-      "last_seen": "2025-12-19",
+      "last_seen": "2025-12-26",
       "days_since_last_seen": 365
     },
     {
       "rank": 2,
-      "item": "BodyJam 80",
+      "item": "BodyJam 68",
       "count": 1,
-      "last_seen": "2025-12-21",
+      "last_seen": "2025-12-28",
       "days_since_last_seen": 363
     },
     {
       "rank": 3,
-      "item": "BodyJam 89",
-      "count": 1,
-      "last_seen": "2025-12-26",
-      "days_since_last_seen": 358
+      "item": "BodyJam 67",
+      "count": 2,
+      "last_seen": "2025-12-27",
+      "days_since_last_seen": 364
     },
     {
       "rank": 4,
-      "item": "BodyJam 68",
-      "count": 1,
+      "item": "BodyJam 39",
+      "count": 2,
       "last_seen": "2025-12-28",
-      "days_since_last_seen": 356
+      "days_since_last_seen": 363
     },
     {
       "rank": 5,
-      "item": "BodyJam 83",
-      "count": 2,
-      "last_seen": "2025-12-24",
-      "days_since_last_seen": 360
-    },
-    {
-      "rank": 6,
-      "item": "BodyJam 99",
-      "count": 2,
-      "last_seen": "2025-12-25",
-      "days_since_last_seen": 359
-    },
-    {
-      "rank": 7,
-      "item": "BodyJam 67",
-      "count": 3,
-      "last_seen": "2025-12-27",
-      "days_since_last_seen": 357
-    },
-    {
-      "rank": 8,
-      "item": "BodyJam 39",
-      "count": 3,
-      "last_seen": "2025-12-28",
-      "days_since_last_seen": 356
-    },
-    {
-      "rank": 9,
       "item": "BodyJam UNKNOWN",
-      "count": 5,
+      "count": 4,
       "last_seen": "2026-01-04",
-      "days_since_last_seen": 349
+      "days_since_last_seen": 356
     }
   ]
 }
